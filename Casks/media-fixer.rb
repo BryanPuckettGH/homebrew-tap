@@ -1,9 +1,9 @@
 cask "media-fixer" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.1.1"
-  sha256 arm:   "ae02cbfe1b613b8c7624522f0b88aee59d2a828fdc17c5e31b357cdad87d2ad0",
-         intel: "8c88e765b96d15626a24dd9d0e29efbbf14449e00d234ffc0e7dd04341048ae1"
+  version "2.2.0"
+  sha256 arm:   "f4688016b051776435d97de152b749d05c62c87f229ceb78dc5e063779be4410",
+         intel: "663d8c784fd58e69e84a7486dccfc9f2b20e83569eeae8d5a677eb36ae592934"
 
   url "https://github.com/BryanPuckettGH/media-fixer/releases/download/v#{version}/Media-Fixer-#{arch}.dmg"
   name "Media Fixer"
