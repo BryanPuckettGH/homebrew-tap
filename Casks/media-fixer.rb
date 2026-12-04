@@ -1,8 +1,11 @@
 cask "media-fixer" do
-  version "2.0.2"
-  sha256 "08351a94717b7f3b9904e9f260ad64c2660756055cf0c3c205b7d12426d720e2"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/BryanPuckettGH/media-fixer/releases/download/v#{version}/Media-Fixer.dmg"
+  version "2.1.0"
+  sha256 arm:   "1acac2459fa0cb2ebff77e5e254285b7b965cab4a21d5e2e38b5fee163c71c95",
+         intel: "ecfc2e9e44b8dc9447d0e33cf35b0018044641313561ca4719e5fd30e6b66d2e"
+
+  url "https://github.com/BryanPuckettGH/media-fixer/releases/download/v#{version}/Media-Fixer-#{arch}.dmg"
   name "Media Fixer"
   desc "Tidies messy movie and TV folders for Plex, Jellyfin, Emby, Kodi and Infuse"
   homepage "https://github.com/BryanPuckettGH/media-fixer"
